@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    #canvas{
+        border: 1px solid black;
+        display: flex;
+        margin-inline: auto;
+        background-color: rgb(255, 255, 255);
+    }
+    .container{
+        display: flex;
+        justify-content: center;
+    }
+    /* .chat-box{
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(255, 50, 50);
+        width: 100vw;
+        height: 100vh;
+    } */
+    /* #title{
+        width: 100%;
+        height: 5%;
+        background-color: aqua;
+    }
+    #message-body{
+        height: 70%;
+        width: 100%;
+        background-color: rgb(91, 88, 255);
+    }
+    #input-section{
+        display: flex;
+        flex-direction: row;
+        height: 5%;
+        background-color: aquamarine;
+        width: auto;
+    }
+    #input-box{
+        height: 100%;
+        width: 90%;
+    }
+    #btn{
+        width: auto;
+        background-color: rgb(14, 255, 34);
+        height: 100%;
+    }
+    #counter{
+        display: flex;
+        height: 20%;
+        align-items: center;
+        justify-content: center;
+    } */
+</style>
+<body>
+    <div class="container">
+         <div id="whiteboard">
+        <center><h1>Online whiteboard</h1></center>
+        <button style="background-color: red; padding: 10px;margin: 5px;" class="btn" id="red">Red</button>
+        <button style="background-color: blue; padding: 10px;margin: 5px;" class="btn" id="blue">Blue</button>
+        <button style="background-color: green; padding: 10px;margin: 5px;" class="btn" id="green">Green</button>
+        <button style="background-color: blueviolet; padding: 10px;margin: 5px;" class="btn" id="blueviolet">BlueViolet</button>
+        <button style="background-color: rgb(236, 236, 236); padding: 10px;margin: 5px;" class="btn" id="erase">Erase</button>
+        <button style="background-color: rgb(236, 236, 236); padding: 10px;margin: 5px;" class="btn" id="save">Save Board</button>
+        <button style="background-color: rgb(236, 236, 236); padding: 10px;margin: 5px;" class="btn" id="drawboard">DrawBoard</button>
+        <button style="background-color: rgb(236, 236, 236); padding: 10px;margin: 5px;" class="btn" id="download">Download</button>
+        <input type="text" id="colorField" placeholder="color name">
+        <button style="background-color: rgb(236, 236, 236); padding: 10px;margin: 5px;" class="btn" id="customColor">Custom color</button>
+        <button style="background-color: rgb(236, 236, 236); padding: 10px;margin: 5px;" class="btn" id="customColor">Colab</button>
+        <canvas id="canvas"></canvas>
+        </div>
+        <!-- <div class="chat-box">
+            <div id="title">
+                <center><h1>Chat-Box</h1></center>
+            </div>
+            <div id="message-body">
+
+            </div>
+            <div id="input-section">
+                <input type="text" id="input-box">
+                <button id="btn">send</button>
+            </div>
+            <div id="counter">
+            <h1>Hello</h1>
+        </div>
+        </div> -->
+        
+    </div>
+</body>
+<script src="main.js" type="module"></script>
+</html>
